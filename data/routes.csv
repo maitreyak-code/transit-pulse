@@ -1,0 +1,7 @@
+route_number,route_name,stops,distance_km,bus_capacity,departure_time,bus_code
+R101,North Hostel Express,North Hostel | Sports Complex | Central Library | Main Gate | Engineering Block,4.20,36,07:45 AM,CB-101+EXTRA
+R102,City Center Shuttle,City Mall | Metro Station | Civic Plaza | Main Gate | Science Hub,12.50,40,08:00 AM,CB-102+EXTRA
+R103,Tech Park Connector,Cyber Park | Innovation Avenue | South Gate | Central Library | AI Lab,16.00,20,08:15 AM,CB-103
+R104,Green Valley Loop,Green Valley | Botanical Park | East Hostel | Central Library | Admin Block,3.80,16,08:10 AM,CB-104
+R105,Railway & Downtown Line,Central Railway | Clock Tower | Hospital Junction | Main Gate | Auditorium,19.50,24,07:30 AM,CB-105
+R106,Lakeside Residential,Lakeside View | Faculty Quarters | Sports Complex | Engineering Block,8.50,20,08:20 AM,CB-106

@@ -1,0 +1,15 @@
+pass_id,student_id,student_name,department,route_number,boarding_stop,distance_km,month,base_fee,distance_charge,concession_applied,concession_amount,total_fee,issued_at
+BP-202612-0001,STU-1001,Aarav Sharma,Computer Science,R101,North Hostel,4.20,2026-12,500.00,84.00,Yes,116.80,467.20,2026-12-16 14:44:01
+BP-202612-0002,STU-1002,Diya Patel,Data Science,R101,Sports Complex,3.50,2026-12,500.00,70.00,Yes,114.00,456.00,2026-12-16 14:44:01
+BP-202612-0003,STU-1003,Rohan Verma,Mechanical Eng,R102,City Mall,12.50,2026-12,500.00,250.00,No,0.00,750.00,2026-12-16 14:44:01
+BP-202612-0004,STU-1004,Ananya Iyer,AI & Robotics,R102,Metro Station,10.00,2026-12,500.00,200.00,No,0.00,700.00,2026-12-16 14:44:01
+BP-202612-0005,STU-1005,Kabir Mehta,Electronics,R103,Cyber Park,16.00,2026-12,500.00,320.00,No,0.00,820.00,2026-12-16 14:44:01
+BP-202612-0006,STU-1006,Meera Nair,Biotechnology,R104,Green Valley,3.80,2026-12,500.00,76.00,Yes,115.20,460.80,2026-12-16 14:44:01
+BP-202612-0007,STU-1007,Vihaan Joshi,Computer Science,R104,East Hostel,2.90,2026-12,500.00,58.00,Yes,111.60,446.40,2026-12-16 14:44:01
+BP-202612-0008,STU-1008,Ishita Rao,Architecture,R105,Central Railway,19.50,2026-12,500.00,390.00,No,0.00,890.00,2026-12-16 14:44:01
+BP-202612-0009,STU-1009,Arjun Reddy,Civil Eng,R105,Clock Tower,14.00,2026-12,500.00,280.00,No,0.00,780.00,2026-12-16 14:44:01
+BP-202612-0010,STU-1010,Sanya Kapoor,Business Admin,R106,Lakeside View,8.50,2026-12,500.00,170.00,No,0.00,670.00,2026-12-16 14:44:01
+BP-202612-0011,STU-1011,Devansh Gupta,Computer Science,R102,City Mall,12.50,2026-12,500.00,250.00,No,0.00,750.00,2026-12-16 14:44:01
+BP-202612-0012,STU-1012,Nisha Kulkarni,Mathematics,R103,Innovation Avenue,11.20,2026-12,500.00,224.00,No,0.00,724.00,2026-12-16 14:44:01
+BP-202612-0013,STU-1013,Pranav Deshmukh,Physics,R101,North Hostel,4.00,2026-12,500.00,80.00,Yes,116.00,464.00,2026-12-16 14:44:01
+BP-202612-0014,STU-1014,Tanvi Malhotra,Design,R106,Faculty Quarters,4.80,2026-12,500.00,96.00,Yes,119.20,476.80,2026-12-16 14:44:01
